@@ -1,0 +1,10 @@
+{
+  "name": "gleec-clone",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static local clone of gleec.com",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  }
+}
